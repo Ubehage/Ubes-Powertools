@@ -32,6 +32,9 @@ Source code is maintained in separate repositories; this repo only contains read
 - Reboot and Shutdown
   - A small program that will reboot the computer and then shut down after a complete reboot.  
     [Reboot and Shutdown Repository](https://github.com/Ubehage/Reboot-and-Shutdown)
+- DiskFiller
+  - Makes a drive look full without writing the data, to test how the PC behaves on a full disk.  
+    [DiskFiller Repository](https://github.com/Ubehage/DiskFiller)
   
 ## Safety notice
 - These programs all have the ability to crash Windows or potentially cause heat damage.
