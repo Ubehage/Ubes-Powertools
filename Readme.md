@@ -35,10 +35,9 @@ Source code is maintained in separate repositories; this repo only contains read
 - DiskFiller
   - Makes a drive look full without writing the data, to test how the PC behaves on a full disk.  
     [DiskFiller Repository](https://github.com/Ubehage/DiskFiller)
-- GPU-Stress (working preview: `GPU-Stress_preview.exe`)
+- GPU-Stress
   - Puts the graphics card under 3D and 2D load, step by step up to "too much".
-  - Still being built; the final version will be `GPU-Stress.exe`.
-  - A short demo with three scenes that ends with a score.  
+  - A short demo with three scenes that ends with a score, in four levels from light to extreme.  
     [GPU-Stress Repository](https://github.com/Ubehage/GPU-Stress)
   
 ## Safety notice
