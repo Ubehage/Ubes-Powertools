@@ -39,6 +39,10 @@ Source code is maintained in separate repositories; this repo only contains read
   - Puts the graphics card under 3D and 2D load, step by step up to "too much".
   - A short demo with three scenes that ends with a score, in four levels from light to extreme.  
     [GPU-Stress Repository](https://github.com/Ubehage/GPU-Stress)
+- StressMonitor
+  - Shows CPU (every thread), memory, disks, network and GPU live, to watch while the other tools run.
+  - Uses so little of the PC itself that it does not disturb the test.  
+    [StressMonitor Repository](https://github.com/Ubehage/StressMonitor)
   
 ## Safety notice
 - These programs all have the ability to crash Windows or potentially cause heat damage.
