@@ -43,6 +43,10 @@ Source code is maintained in separate repositories; this repo only contains read
   - Shows CPU (every thread), memory, disks, network and GPU live, to watch while the other tools run.
   - Uses so little of the PC itself that it does not disturb the test.  
     [StressMonitor Repository](https://github.com/Ubehage/StressMonitor)
+- EasyCopy3 (beta: `EasyCopy3_preview.exe`)
+  - Copies files and folders and handles every error, so the copy always goes on, even from a failing disk.
+  - Still being tested; the final version will be `EasyCopy3.exe`.  
+    [EasyCopy3 Repository](https://github.com/Ubehage/EasyCopy-3)
   
 ## Safety notice
 - These programs all have the ability to crash Windows or potentially cause heat damage.
