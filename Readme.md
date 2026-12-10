@@ -2,7 +2,7 @@
 
 Small, portable Windows tools for pushing a PC to its limits and watching what happens:
 Load the CPU, memory, disk and graphics card, flood the desktop with windows, and watch it all live.
-A few everyday helpers are included too: a file copier that survives a failing disk, a bit flipper, and two ways to shut the PC down.
+A few everyday helpers are included too: a file copier that survives a failing disk, a bit flipper, one that keeps the PC awake, and two ways to shut it down.
 Inspired by the old Windows 2000 Resource Kit.
 
 Every tool is a single EXE written in VB6: no installer, no runtimes, nothing to set up.
@@ -37,6 +37,10 @@ This repository holds only the ready-to-run EXEs; each tool's source code is in 
   - Shows every processor thread, memory, disks, network and GPU live, to watch while the other tools run.
   - Uses so little of the PC itself that it does not disturb the test.  
     [StressMonitor Repository](https://github.com/Ubehage/StressMonitor)
+- PowerHold
+  - Keeps the PC awake and the display on during a long stress run, until you stop it or for a set time.
+  - Shows when Windows would otherwise sleep, turn the display off or start the screensaver. Changes no settings.  
+    [PowerHold Repository](https://github.com/Ubehage/PowerHold)
 - EasyCopy3
   - Copies files and folders and handles every error, so the copy can always go on, even from a failing disk.
   - Copy jobs that queue per disk, one UAC prompt per session, and a copy window for each job.  
