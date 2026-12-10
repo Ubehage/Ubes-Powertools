@@ -1,52 +1,57 @@
 # Ubes PowerTools
 
-This is a collection of small tools and utilities, designed to test system performance.
+Small, portable Windows tools for pushing a PC to its limits and watching what happens:
+Load the CPU, memory, disk and graphics card, flood the desktop with windows, and watch it all live.
+A few everyday helpers are included too: a file copier that survives a failing disk, a bit flipper, and two ways to shut the PC down.
 Inspired by the old Windows 2000 Resource Kit.
 
----
-
-This repo contains a collection of executables for stress-testing and exploring Windows system limits. 
-Source code is maintained in separate repositories; this repo only contains ready-to-run binaries.
-
+Every tool is a single EXE written in VB6: no installer, no runtimes, nothing to set up.
+This repository holds only the ready-to-run EXEs; each tool's source code is in its own repository, linked below.
 
 ## Vision
-- Empower the user to destroy their own pc, with a safety-switch at hand.
+- Empower the user to destroy their own PC, with a safety switch at hand.
+
 
 ## Included products
-- MemEater
-  - Allocates large amounts of memory to test system stability under pressure.  
-    [MemEater Repository](https://github.com/Ubehage/MemEater)
-- ShutdownTimer
-  - A simple program for shutting down the computer after a specified amount of time.  
-    [ShutdownTimer Repository](https://github.com/Ubehage/ShutdownTimer-v2)
 - CPU-Stress
-  - Can overload the CPU at will.
-  - Per-core control. The user can overload certain cores, or all at once.  
+  - Loads the CPU one processor thread at a time, or all of them at once. Click a thread in the overview to start or stop it.
+  - Can run your own stress code: a short assembly script written in the built-in editor.  
     [CPU-Stress Repository](https://github.com/Ubehage/CPU-Stress)
-- Bit Manipulator
-  - A small program for changing a single bit anywhere in a file.  
-    [Bit Manipulator Repository](https://github.com/Ubehage/Ubehage-s-Bit-Manipulator)
-- WindowFun
-  - A small program originally made for fun, that can spawn thousands of processes and windows very fast.  
-    [WindowFun Repository](https://github.com/Ubehage/WindowFun)
-- Reboot and Shutdown
-  - A small program that will reboot the computer and then shut down after a complete reboot.  
-    [Reboot and Shutdown Repository](https://github.com/Ubehage/Reboot-and-Shutdown)
+- MemEater
+  - Eats memory: all of the RAM in one click, or 1 GB at a time, also beyond the RAM and into the page file.
+  - Can lock what it eats in RAM. Everything is given back with one click, and always when MemEater closes.  
+    [MemEater Repository](https://github.com/Ubehage/MemEater)
 - DiskFiller
-  - Makes a drive look full without writing the data, to test how the PC behaves on a full disk.  
+  - Makes a drive look full in a second without writing the data, and keeps it at the level you choose.
+  - Gives the space back with one click. Even if DiskFiller crashes, Windows frees the space by itself.  
     [DiskFiller Repository](https://github.com/Ubehage/DiskFiller)
 - GPU-Stress
-  - Puts the graphics card under 3D and 2D load, step by step up to "too much".
-  - A short demo with three scenes that ends with a score, in four levels from light to extreme.  
+  - Puts the graphics card under 3D and 2D load that you turn up step by step.
+  - A short self-running demo in three scenes and four levels, from light to extreme, that ends with a score.  
     [GPU-Stress Repository](https://github.com/Ubehage/GPU-Stress)
+- WindowFun
+  - Fills the screen with windows that multiply: close a level, and twice as many windows open in the next one.
+  - Made for fun, and a hard test of how Windows copes with thousands of windows.  
+    [WindowFun Repository](https://github.com/Ubehage/WindowFun)
 - StressMonitor
-  - Shows CPU (every thread), memory, disks, network and GPU live, to watch while the other tools run.
+  - Shows every processor thread, memory, disks, network and GPU live, to watch while the other tools run.
   - Uses so little of the PC itself that it does not disturb the test.  
     [StressMonitor Repository](https://github.com/Ubehage/StressMonitor)
 - EasyCopy3
-  - Copies files and folders and handles every error, so the copy always goes on, even from a failing disk.
+  - Copies files and folders and handles every error, so the copy can always go on, even from a failing disk.
   - Copy jobs that queue per disk, one UAC prompt per session, and a copy window for each job.  
     [EasyCopy3 Repository](https://github.com/Ubehage/EasyCopy-3)
+- Bit Manipulator
+  - Flips or removes a single bit anywhere in a file, in place or in a new copy, to see how programs handle a damaged file.  
+    [Bit Manipulator Repository](https://github.com/Ubehage/Ubehage-s-Bit-Manipulator)
+- ShutdownTimer
+  - Shuts down, restarts, hibernates or logs off the PC after the hours, minutes and seconds you set.
+  - Can force open programs to close, and install pending Windows updates on the way down.  
+    [ShutdownTimer Repository](https://github.com/Ubehage/ShutdownTimer-v2)
+- Reboot and Shutdown
+  - Restarts the PC, waits for Windows to start and for you to log in, and then shuts it down.
+  - On newer Windows versions, pending updates are installed during the restart.  
+    [Reboot and Shutdown Repository](https://github.com/Ubehage/Reboot-and-Shutdown)
   
 ## Safety notice
 - These programs all have the ability to crash Windows or potentially cause heat damage.
