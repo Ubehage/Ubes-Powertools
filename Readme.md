@@ -5,7 +5,7 @@ Load the CPU, memory, disk and graphics card, flood the desktop with windows, an
 A few everyday helpers are included too: a file copier that survives a failing disk, a bit flipper, one that keeps the PC awake, and two ways to shut it down.
 Inspired by the old Windows 2000 Resource Kit.
 
-Every tool is a single EXE written in VB6: no installer, no runtimes, nothing to set up.
+Every tool is a single program: no installer, no runtimes, nothing to set up. Most are written in VB6; Consume is built with UBE and runs on Linux too.
 This repository holds only the ready-to-run EXEs; each tool's source code is in its own repository, linked below.
 
 ## Vision
@@ -21,6 +21,10 @@ This repository holds only the ready-to-run EXEs; each tool's source code is in 
   - Eats memory: all of the RAM in one click, or 1 GB at a time, also beyond the RAM and into the page file.
   - Can lock what it eats in RAM. Everything is given back with one click, and always when MemEater closes.  
     [MemEater Repository](https://github.com/Ubehage/MemEater)
+- Consume
+  - The memory eater for the console: takes all the memory there is, or a set amount, until its window is closed.
+  - Can lock what it eats in RAM. For Windows (`Consume.exe`) and Linux (`consume`), native 64-bit.  
+    [Consume Repository](https://github.com/Ubehage/Consume-64bit)
 - DiskFiller
   - Makes a drive look full in a second without writing the data, and keeps it at the level you choose.
   - Gives the space back with one click. Even if DiskFiller crashes, Windows frees the space by itself.  
