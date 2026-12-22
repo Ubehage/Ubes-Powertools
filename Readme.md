@@ -2,7 +2,7 @@
 
 Small, portable Windows tools for pushing a PC to its limits and watching what happens:
 Load the CPU, memory, disk and graphics card, flood the desktop with windows, and watch it all live.
-A few everyday helpers are included too: a file copier that survives a failing disk, a bit flipper, one that keeps the PC awake, and two ways to shut it down.
+A few everyday helpers are included too: a file copier that survives a failing disk, a disk editor, a bit flipper, one that keeps the PC awake, and two ways to shut it down.
 Inspired by the old Windows 2000 Resource Kit.
 
 Every tool is a single program: no installer, no runtimes, nothing to set up. Most are written in VB6; Consume is built with UBE and runs on Linux too.
@@ -49,6 +49,10 @@ This repository holds only the ready-to-run EXEs; each tool's source code is in 
   - Copies files and folders and handles every error, so the copy can always go on, even from a failing disk.
   - Copy jobs that queue per disk, one UAC prompt per session, and a copy window for each job.  
     [EasyCopy3 Repository](https://github.com/Ubehage/EasyCopy-3)
+- DiskEditor
+  - Shows disks, volumes and files sector by sector, in hex and as text, and explains the MBR, GPT, FAT and exFAT structures it finds.
+  - Changes bytes and writes them back after a confirmation. The disk Windows runs from is refused unless you allow it.  
+    [DiskEditor Repository](https://github.com/Ubehage/Disk-Editor)
 - Bit Manipulator
   - Flips or removes a single bit anywhere in a file, in place or in a new copy, to see how programs handle a damaged file.  
     [Bit Manipulator Repository](https://github.com/Ubehage/Ubehage-s-Bit-Manipulator)
