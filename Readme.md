@@ -55,6 +55,7 @@ This repository holds only the ready-to-run EXEs; each tool's source code is in 
     [DiskEditor Repository](https://github.com/Ubehage/Disk-Editor)
 - ISOEditor
   - Opens, changes and creates ISO images: their files and folders, their boot setup (BIOS and UEFI), and their bytes.
+  - Edits floppy images too, opens CD images (BIN/CUE, CloneCD, NRG) and exports their audio tracks to MP3 and WAV.
   - Copies the boot setup from another image, or sets up UEFI from a folder. Every saved image is read back and compared before it replaces the old one.  
     [ISOEditor Repository](https://github.com/Ubehage/ISO-Editor)
 - Bit Manipulator
