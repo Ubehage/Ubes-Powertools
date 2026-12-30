@@ -49,9 +49,9 @@ This repository holds only the ready-to-run EXEs; each tool's source code is in 
   - Copies files and folders and handles every error, so the copy can always go on, even from a failing disk.
   - Copy jobs that queue per disk, one UAC prompt per session, and a copy window for each job.  
     [EasyCopy3 Repository](https://github.com/Ubehage/EasyCopy-3)
-- EasyCopy-64bit (preview)
-  - EasyCopy3 as native 64-bit programs for Windows (`EasyCopy-64bit_preview.exe`) and Linux (`EasyCopy-64bit_preview`).
-  - The same functions and the same version number. Still being tested.  
+- EasyCopy-64bit
+  - EasyCopy3 as native 64-bit programs for Windows (`EasyCopy-64bit.exe`) and Linux (`EasyCopy-64bit`).
+  - The same functions and the same version number.  
     [EasyCopy-64bit Repository](https://github.com/Ubehage/EasyCopy-3-64bit)
 - DiskEditor
   - Shows disks, volumes and files sector by sector, in hex and as text, and explains the MBR, GPT, FAT and exFAT structures it finds.
