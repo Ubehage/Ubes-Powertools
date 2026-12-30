@@ -5,7 +5,7 @@ Load the CPU, memory, disk and graphics card, flood the desktop with windows, an
 A few everyday helpers are included too: a file copier that survives a failing disk, a disk editor, an ISO editor, a bit flipper, one that keeps the PC awake, and two ways to shut it down.
 Inspired by the old Windows 2000 Resource Kit.
 
-Every tool is a single program: no installer, no runtimes, nothing to set up. Most are written in VB6; Consume and EasyCopy-64bit are built with UBE and run on Linux too.
+Every tool is a single program: no installer, no runtimes, nothing to set up. Most are written in VB6; Consume and EasyCopy-64bit are built with UBE-Basic and run on Linux too.
 This repository holds only the ready-to-run EXEs; each tool's source code is in its own repository, linked below.
 
 ## Vision
