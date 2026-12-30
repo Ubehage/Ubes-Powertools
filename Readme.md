@@ -52,7 +52,7 @@ This repository holds only the ready-to-run EXEs; each tool's source code is in 
 - EasyCopy-64bit (preview)
   - EasyCopy3 as native 64-bit programs for Windows (`EasyCopy-64bit_preview.exe`) and Linux (`EasyCopy-64bit_preview`).
   - The same functions and the same version number. Still being tested.  
-    [EasyCopy-64bit Repository](https://github.com/Ubehage/EasyCopy-64bit)
+    [EasyCopy-64bit Repository](https://github.com/Ubehage/EasyCopy-3-64bit)
 - DiskEditor
   - Shows disks, volumes and files sector by sector, in hex and as text, and explains the MBR, GPT, FAT and exFAT structures it finds.
   - Changes bytes and writes them back after a confirmation. The disk Windows runs from is refused unless you allow it.  
