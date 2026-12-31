@@ -5,7 +5,7 @@ Load the CPU, memory, disk and graphics card, flood the desktop with windows, an
 A few everyday helpers are included too: a file copier that survives a failing disk, a disk editor, an ISO editor, a bit flipper, one that keeps the PC awake, and two ways to shut it down.
 Inspired by the old Windows 2000 Resource Kit.
 
-Every tool is a single program: no installer, no runtimes, nothing to set up. Most are written in VB6; Consume and EasyCopy-64bit are built with UBE-Basic and run on Linux too.
+Every tool is a single program: no installer, no runtimes, nothing to set up. Most are written in VB6; Consume, CPU-Stress-64bit and EasyCopy-64bit are built with UBE-Basic and run on Linux too.
 This repository holds only the ready-to-run EXEs; each tool's source code is in its own repository, linked below.
 
 ## Vision
@@ -17,6 +17,10 @@ This repository holds only the ready-to-run EXEs; each tool's source code is in 
   - Loads the CPU one processor thread at a time, or all of them at once. Click a thread in the overview to start or stop it.
   - Can run your own stress code: a short assembly script written in the built-in editor.  
     [CPU-Stress Repository](https://github.com/Ubehage/CPU-Stress)
+- CPU-Stress-64bit
+  - CPU-Stress as native 64-bit programs for Windows (`CPU-Stress-64bit.exe`) and Linux (`CPU-Stress-64bit`).
+  - The same functions and the same version number. Scripts can use the 64-bit registers.  
+    [CPU-Stress-64bit Repository](https://github.com/Ubehage/CPU-Stress-64bit)
 - MemEater
   - Eats memory: all of the RAM in one click, or 1 GB at a time, also beyond the RAM and into the page file.
   - Can lock what it eats in RAM. Everything is given back with one click, and always when MemEater closes.  
